@@ -7,5 +7,5 @@ React-native uses flexbox for its layout system which makes responsiveness a lit
 
 # Optimization/Architecture:
 1. Low/High image resolutions: loading of images is an expensive task and can slow down the app UI rendering, especially on slower network connections, creating low and high-resolution versions of the image can improve the performance and save bandwidth since we’d only render the high-resolution images when we need to and low resolution everywhere else(eg search page, user list)
-2. Loading the data on pages
+2. Implement _pagination_ on the API so data can be fetched in smaller quantities to improve response time and perf in general
 3. Caching of images would also improve the performance of the app
